@@ -16,7 +16,9 @@
 
 
 **### We have two sides in the project,**
+
 **###                            1 Server Side**
+
 **###                            2 Client Side**
 
 
@@ -39,5 +41,15 @@ This application is made up of two pages
                  1 The First page is classification page and knowledge generation.
                  
                  2 The second one is graph generation page.
+
+Softwares used in the current assignments are
+                 
+                 1 I used webstorm for client side html programming.
+                
+                 2 brackets is used for checking the results.
+
+                 3 Eclipse is used for sever side.
+
+> **# Screenshots**
             
 
