@@ -51,5 +51,36 @@ Softwares used in the current assignments are
                  3 Eclipse is used for sever side.
 
 > **# Screenshots**
+
+Screenshot for main page.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/1.PNG)
+
+tags relating to first REST service image
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/2.PNG)
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/3.png)
+
+output for second rest service.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/5.PNG)
+
+output of third rest service chart.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/6.PNG)
+
+this is the Json data for rest service.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/7.PNG)
+
+this is the supporting image checked of mountain image.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/8.PNG)
+
+tags for the mountain image.
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-8/blob/master/documentation/9.PNG)
+
             
 
